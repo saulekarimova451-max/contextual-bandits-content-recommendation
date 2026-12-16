@@ -1,0 +1,9 @@
+Environment,Algorithm,visits 1-2k,visits 9k-11k,last 2k
+Stationary,Classical ε-Greedy,0.0552,0.0436,0.042
+Stationary,Linear ε-Greedy,0.0434,0.0228,0.0219
+Stationary,LinUCB,0.0692,0.012,0.0087
+Stationary,Linear TS,0.1235,0.0224,0.0138
+Gradual drift,Classical ε-Greedy,0.0673,0.0598,0.1535
+Gradual drift,Linear ε-Greedy,0.0672,0.0466,0.0617
+Gradual drift,LinUCB,0.081,0.0285,0.0343
+Gradual drift,Linear TS,0.1407,0.0444,0.0612

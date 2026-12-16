@@ -1,0 +1,5 @@
+Algorithm,last 2k before shift,first 2k after shift,last 2k of horizon
+Classical ε-Greedy,0.0426,0.3754,0.151
+Linear ε-Greedy,0.0203,0.3032,0.0436
+LinUCB,0.0106,0.2109,0.0168
+Linear TS,0.0229,0.3315,0.0572
