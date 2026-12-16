@@ -11,7 +11,6 @@ Three learning algorithms are built from scratch in NumPy and compared with a si
 
 They are tested in three situations: user tastes stay the same, tastes change suddenly, and tastes slowly drift over time.
 
-*Coursework for GOOP 3210 Reinforcement Learning for Big Data, Astana IT University. Author: Saule Karimova, BDA-2405 (seed 240597).*
 
 ## Individual configuration
 
@@ -25,11 +24,11 @@ They are tested in three situations: user tastes stay the same, tastes change su
 
 | File | Description |
 |---|---|
-| `RL_Assignment1_240597.ipynb` | Main notebook: data generation, environments, agents, experiments, plots and tables |
-| `RL_Assignment1_Report_240597.pdf` | Report with settings, plots, results and conclusions |
-| `outputs/synthetic_log_stationary_run0.csv` | Generated dataset: contexts, true click probabilities and potential outcomes (stationary environment, run 0) |
-| `outputs/table1.csv` | Table 1: final reward, regret and CTR (mean ± std over 5 runs) |
-| `outputs/table2.csv` | Table 2: sensitivity analysis (ε, c, v) in the sudden-shift environment |
+| `contextual_bandits_recommendation.ipynb` | Main notebook: data generation, environments, agents, experiments, plots and tables |
+| `contextual_bandits_report.pdf` | Report with settings, plots, results and conclusions |
+| `outputs/synthetic_click_data.csv` | Generated dataset: contexts, true click probabilities and potential outcomes (stationary environment, run 0) |
+| `outputs/final_performance.csv` | Table 1: final reward, regret and CTR (mean ± std over 5 runs) |
+| `outputs/sensitivity_analysis.csv` | Table 2: sensitivity analysis (ε, c, v) in the sudden-shift environment |
 | `outputs/regret_phases_*.csv` | Regret per visit before and after the shift |
 | `figures/` | Cumulative reward, cumulative regret, running average reward, rolling CTR, sensitivity and true-vs-estimated plots |
 
